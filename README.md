@@ -1,0 +1,1 @@
+Built using the SDD (Spec-Driven Development) approach, this AI-Powered Test Case Generator intelligently analyzes code snippets and repositories to create smart, production-ready test suites. It automates unit, integration, API, and edge-case testing with repository-aware AI insights for faster and more reliable development.
